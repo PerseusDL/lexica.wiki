@@ -1,11 +1,10 @@
-# About PerseusDL/lexica.
-
+# About PerseusDL/lexica.  
+***
 [Contents](https://github.com/PerseusDL/lexica/wiki#contents)  
 [Status](https://github.com/PerseusDL/lexica/wiki#status)  
 [Limitations](https://github.com/PerseusDL/lexica/wiki#limitations)  
-[Making changes and reporting errors](https://github.com/PerseusDL/lexica/wiki#limitations)  
+[Making changes and reporting errors](https://github.com/PerseusDL/lexica/wiki#making-changes-and-reporting-errors)  
 [Reuse](https://github.com/PerseusDL/lexica/wiki#reuse)  
-
 ***
 
 ## **Contents**  
