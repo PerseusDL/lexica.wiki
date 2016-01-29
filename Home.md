@@ -35,7 +35,7 @@ Please note that any changes made to the data hosted on GitHub will not be visib
 If you know of an error in the Perseus edition of the LSJ9 or the Perseus edition of the Lewis & Short, we recommend the following:  
 
 ### If you are comfortable with GitHub  
-* Create an issue in this repository. Please include as much information as possible, including links to Perseus that fully describe the problem. You need not do anything further.    
+* [Create an issue in this repository.](https://github.com/PerseusDL/lexica/issues) Please include as much information as possible, including links to Perseus that fully describe the problem. You need not do anything further.    
 * After creating the issue, you may feel free to clone this repo, create a branch that references your issue number, make any corrections, and enter a pull request. In the case of extensive edits, please inform us if you wish to receive a credit line in the file for your change.  
 
 ### If you are not comfortable with GitHub  
