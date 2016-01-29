@@ -1,1 +1,1 @@
-This repo is maintained by the Perseus Digital Library Project [http://www.perseus.tufts.edu/hopper/].
+This repo is maintained by the Perseus Digital Library Project http://www.perseus.tufts.edu/hopper/.
