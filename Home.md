@@ -1,8 +1,12 @@
 # About PerseusDL/lexica.
 
-[Contents](https://github.com/PerseusDL/lexica/wiki#contents)
-[Status](https://github.com/PerseusDL/lexica/wiki#status)
-[Limitations](https://github.com/PerseusDL/lexica/wiki#limitations)
+[Contents](https://github.com/PerseusDL/lexica/wiki#contents)  
+[Status](https://github.com/PerseusDL/lexica/wiki#status)  
+[Limitations](https://github.com/PerseusDL/lexica/wiki#limitations)  
+[Making changes and reporting errors](https://github.com/PerseusDL/lexica/wiki#limitations)  
+[Reuse](https://github.com/PerseusDL/lexica/wiki#reuse)  
+
+***
 
 ## **Contents**  
 PerseusDL/lexica hosts the source files for two specific Perseus works: 
@@ -39,6 +43,6 @@ If you know of an error in the Perseus edition of the LSJ9 or the Perseus editio
 * Please email the [Perseus Webmaster](mailto:perseus_webmaster@tufts.edu) and we will create an issue on your behalf. As above, please include as much information as possible, including links to Perseus that fully describe the problem. 
 * In the case of extensive edits, you may request a credit line in the file.  
 
-## **May I reuse this?**  
+## **Reuse**  
 Yes, according to the terms in the [readme file](https://github.com/PerseusDL/lexica/blob/master/CTS_XML_TEI/perseus/pdllex/lat/ls/README.md).  
 We ask in all cases that you respect the work of those who funded and curated this data and preserve the header(s) of the files. If you have questions about credits for a derivative work, please create an issue or email the [Perseus Webmaster](mailto:perseus_webmaster@tufts.edu).
