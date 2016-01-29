@@ -1,13 +1,16 @@
 # About PerseusDL/lexica.
+
+[Contents](https://github.com/PerseusDL/lexica/wiki#contents)
+[Status](https://github.com/PerseusDL/lexica/wiki#status)
+[Limitations](https://github.com/PerseusDL/lexica/wiki#limitations)
+
 ## **Contents**  
 PerseusDL/lexica hosts the source files for two specific Perseus works: 
 
-1. The LSJ9 Perseus edition  
-http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.04.0057  
+1. [The LSJ9 Perseus edition](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.04.0057)  
 Henry George Liddell. Robert Scott. A Greek-English Lexicon. revised and augmented throughout by. Sir Henry Stuart Jones. with the assistance of. Roderick McKenzie. Oxford. Clarendon Press. 1940.
 
-2. The Lewis and Short Latin Dictionary  
-http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.04.0059  
+2. [The Lewis and Short Latin Dictionary](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.04.0059)  
 A Latin Dictionary. Founded on Andrews' edition of Freund's Latin dictionary. revised, enlarged, and in great part rewritten by. Charlton T. Lewis, Ph.D. and. Charles Short, LL.D. Oxford. Clarendon Press. 1879.
 
 ## **Status**  
