@@ -1,4 +1,4 @@
-# About The PerseusDL/lexica.
+# About PerseusDL/lexica.
 ## **Contents**  
 PerseusDL/lexica hosts the source files for two specific Perseus works: 
 
