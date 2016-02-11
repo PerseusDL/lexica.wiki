@@ -43,5 +43,5 @@ If you know of an error in the Perseus edition of the LSJ9 or the Perseus editio
 * In the case of extensive edits, you may request a credit line in the file.  
 
 ### **Reuse**  
-Yes, according to the terms in the [readme file](https://github.com/PerseusDL/lexica/blob/master/CTS_XML_TEI/perseus/pdllex/lat/ls/README.md).  
+These files are made available according to the terms in the [readme file](https://github.com/PerseusDL/lexica/blob/master/CTS_XML_TEI/perseus/pdllex/lat/ls/README.md).  
 We ask in all cases that you respect the work of those who funded and curated this data and preserve the header(s) of the files. If you have questions about credits for a derivative work, please create an issue or email the [Perseus Webmaster](mailto:perseus_webmaster@tufts.edu).
