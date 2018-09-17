@@ -17,7 +17,7 @@ Henry George Liddell. Robert Scott. A Greek-English Lexicon. revised and augment
 A Latin Dictionary. Founded on Andrews' edition of Freund's Latin dictionary. revised, enlarged, and in great part rewritten by. Charlton T. Lewis, Ph.D. and. Charles Short, LL.D. Oxford. Clarendon Press. 1879.
 
 ### **Status**  
-These two files were not included in the [Perseus source data downloads] (http://www.perseus.tufts.edu/hopper/opensource/download) as, at the time of the open source releases, it was determined that there were markup problems with the data. 
+These two files were not included in the [Perseus source data downloads](http://www.perseus.tufts.edu/hopper/opensource/download) as, at the time of the open source releases, it was determined that there were markup problems with the data. 
 As these files were frequently requested by researchers, app developers, and other end users, and we began the practice of distributing the files on an informal ad hoc basis.  
 Once we began the from the old Perseus Java Hopper open source releases to PerseusDL on GitHub, we no longer wished to maintain this special means of distribution channel, as this led to confusion about licensing, credits, and file history.
 Accordingly, the files were moved to this repo. At that time, some regularization clean up was done on citations to address one area of known issues.
