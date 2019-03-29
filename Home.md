@@ -24,7 +24,7 @@ Accordingly, the files were moved to this repo. At that time, some regularizatio
 
 ### **Limitations**  
 * The Greek is still in beta code, not Unicode.  
-* The LSJ9 file is split because of the size of the original file, which is not ideal.  
+* The LSJ9 file was split because of the original file was too large based on GitHub data uploading limitations. This is not intentional and not what we prefer.
 * There are known inconsistencies with tagging and related markup, as well as silent data entry errors. 
 * This is not the same data as is currently hosted on the Perseus Digital Library: there may be changes in these files that are not visible on the Perseus site.  
 * [...]
