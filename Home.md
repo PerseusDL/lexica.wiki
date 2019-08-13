@@ -27,6 +27,7 @@ Accordingly, the files were moved to this repo. At that time, some regularizatio
 * The LSJ9 file was split because of the original file was too large based on GitHub data uploading limitations. This is not intentional and not what we prefer.
 * There are known inconsistencies with tagging and related markup, as well as silent data entry errors. 
 * This is not the same data as is currently hosted on the Perseus Digital Library: there may be changes in these files that are not visible on the Perseus site.  
+* There are other versions of this file that have been in reuse elsewhere and this has resulted in several different versions of the data. Edits or corrections made by others have not been incorporated into this file. Files distributed by others may in fact include errors found in earlier versions.
 * [...]
 
 ### **Making changes and reporting errors**  
